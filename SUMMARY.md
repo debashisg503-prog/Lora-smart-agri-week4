@@ -1,0 +1,13 @@
+# Yuva Intern — Week 4 Submission Summary
+
+## Portal Submission Checklist
+1. Report File (.doc or .docx): Upload Week4_Performance_Evaluation_Optimization_Study.docx.
+2. GitHub Project URL (Compulsory for Technical Tasks): Publish this repository on GitHub and paste its URL into the GitHub project URL field.
+3. Report Description (Minimum 200 Words): Paste the description below into the description box.
+
+## Portal Description (200+ Words)
+This Week 4 report presents a comprehensive Performance Evaluation and Optimization Study of a LoRa-Enabled Smart Agriculture Hardware Node engineered around an ESP32 dual-core microcontroller, a Capacitive Soil Moisture Sensor v2.0, a DHT11 digital temperature and relative humidity sensor, a 16x2 I2C LCD display module, a 4-channel relay actuation driver for irrigation control, and a Ra-02 (SX1278, 433 MHz) sub-GHz LoRa transceiver. Designed to address the practical demands of unattended agricultural telemetry and field actuation, the report examines both individual subsystem characteristics and coupled hardware interactions across signal acquisition, power regulation, wireless link performance, and thermal behavior.
+
+To evaluate system behavior under realistic operating conditions, four simulation scenarios are established and analyzed: close-range bench calibration and continuous polling (S1), mid-range open-field telemetry at 250 m (S2), dense crop canopy signal attenuation at 600 m (S3), and high-stress long-range operation at 900 m with elevated ambient temperature and multi-channel relay actuation (S4). Analytical models and simulation plots quantify mean active current draw, receiver signal strength and signal-to-noise ratio across spreading factors (SF7-SF12), packet delivery ratio, 60-minute enclosure temperature rise, and projected battery autonomy on a 3000 mAh cell.
+
+Diagnostic evaluation pinpoints key performance bottlenecks, including extended LoRa packet air-time and energy overhead when locking high spreading factors across short or moderate distances, inductive relay switching transients and supply rail sag under simultaneous actuation, ADC non-linearity and capacitive probe drift, and continuous power drain from unoptimized polling and LCD backlight operation. Corresponding hardware and firmware optimization strategies—such as adaptive spreading factor selection, high-efficiency buck regulation with proper decoupling, flyback protection and staggered relay switching, ADC calibration with sensor gating, and event-driven deep-sleep duty cycling—are detailed alongside annotated diagrams, summary tables, and future recommendations for solar-powered field deployment.
