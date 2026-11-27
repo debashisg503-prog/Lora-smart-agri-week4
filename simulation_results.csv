@@ -1,0 +1,5 @@
+scenario_id,scenario_name,distance_m,ambient_temp_c,baseline_active_current_ma,optimized_active_current_ma,estimated_rssi_dbm,baseline_pdr_pct,optimized_pdr_pct,baseline_temp_rise_c,optimized_temp_rise_c,baseline_battery_days_3000mah,optimized_battery_days_3000mah,current_reduction_pct,pdr_gain_pts,temp_rise_reduction_c
+S1,Baseline Bench (SF12, 1m),1,28.0,148.5,96.4,-58.0,99.4,99.9,6.2,3.5,11.4,174.5,35.1,0.5,2.7
+S2,Mid-Range Field (SF10, 250m),250,32.0,136.2,82.1,-96.0,96.8,99.5,8.4,4.8,14.2,182.0,39.7,2.7,3.6
+S3,Crop Canopy (SF9, 600m),600,36.0,142.8,88.5,-108.0,87.5,97.2,11.1,6.4,12.6,168.4,38.0,9.7,4.7
+S4,Heavy Stress Load (SF12, 900m),900,42.0,164.0,104.2,-117.0,76.0,93.8,21.5,9.8,10.1,156.2,36.5,17.8,11.7
